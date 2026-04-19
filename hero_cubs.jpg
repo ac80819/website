@@ -1,0 +1,14 @@
+South Georgia Bear Project website package
+
+Files:
+- index.html
+- styles.css
+- images/
+
+How to use:
+1. Upload everything in this folder to a GitHub repository.
+2. Make sure index.html stays in the top level.
+3. Turn on GitHub Pages in Settings > Pages.
+4. Publish from the main branch / root folder.
+
+You can edit text directly in index.html or ask ChatGPT to revise the files for you.

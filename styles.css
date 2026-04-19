@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>South Georgia Bear Project</title>
+  <meta
+    name="description"
+    content="Research, monitoring, and conservation focused on black bears in south Georgia."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand">
+        <span class="brand-kicker">University of Georgia</span>
+        <span class="brand-title">South Georgia Bear Project</span>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#report">Sightings</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="images/hero_cubs.jpg" alt="Researcher holding black bear cubs in the field" class="hero-bg" />
+      <div class="hero-overlay"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Black bear research in south Georgia</p>
+          <h1>South Georgia Bear Project</h1>
+          <p class="hero-text">
+            A research and monitoring project focused on black bear connectivity,
+            genetics, hair snares, GPS collaring, camera detections, and public sightings
+            across south Georgia.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#research">Explore the Project</a>
+            <a class="btn btn-secondary" href="https://survey123.arcgis.com/share/018169ff47fe4ec694b55c933826585d" target="_blank" rel="noreferrer">Report a Bear Sighting</a>
+          </div>
+        </div>
+
+        <div class="hero-cards">
+          <div class="hero-card hero-card-large">
+            <img src="images/team_bear.jpg" alt="Field crew with an adult black bear" />
+          </div>
+          <div class="hero-card">
+            <img src="images/camera_open.jpg" alt="Trail camera image of bears in pine habitat" />
+          </div>
+          <div class="hero-card">
+            <img src="images/cub_portrait.jpg" alt="Black bear cub in vegetation" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section intro" id="about">
+      <div class="container intro-grid">
+        <div>
+          <p class="eyebrow dark">About the project</p>
+          <h2>A research-first website for the whole project</h2>
+          <p>
+            The South Georgia Bear Project is designed to communicate the broader scope of
+            black bear research happening in south Georgia. Instead of functioning only as a
+            sightings page, this site can act as the public-facing home for the full project:
+            movement ecology, connectivity, genetics, field methods, camera detections, and
+            outreach.
+          </p>
+          <p>
+            The site can also direct visitors to the public reporting form, making it easier
+            for people to learn about the research and contribute sightings in one place.
+          </p>
+        </div>
+
+        <div class="intro-panel">
+          <h3>Project themes</h3>
+          <ul>
+            <li>Landscape connectivity and movement pathways</li>
+            <li>Genetics and hair snare sampling</li>
+            <li>GPS collaring and movement ecology</li>
+            <li>Remote camera monitoring</li>
+            <li>Public reporting and outreach</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Research areas</p>
+          <h2>Integrated methods for understanding bears across the landscape</h2>
+          <p>
+            This first draft is styled as a clean project homepage with clear sections,
+            strong photography, and research topics similar in spirit to a wildlife lab site.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="info-card">
+            <span class="card-number">01</span>
+            <h3>Connectivity</h3>
+            <p>
+              Understanding connectivity helps identify how bears move between occupied
+              areas, where travel corridors may exist, and where barriers or landscape
+              change could influence movement.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="card-number">02</span>
+            <h3>Genetics & Hair Snares</h3>
+            <p>
+              Hair snares and noninvasive sampling can support genetic work on diversity,
+              relatedness, and population structure while expanding detection across remote habitat.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="card-number">03</span>
+            <h3>GPS Collaring</h3>
+            <p>
+              Collared bears provide detailed movement data that can be linked to habitat,
+              roads, wetlands, forest conditions, and seasonal behavior.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <span class="card-number">04</span>
+            <h3>Camera Monitoring</h3>
+            <p>
+              Remote cameras document family groups, activity, reproduction, and repeated
+              use of sites across south Georgia habitats.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-section">
+      <div class="container feature-grid">
+        <div class="feature-image">
+          <img src="images/camera_open.jpg" alt="Trail camera image in pine habitat" />
+        </div>
+        <div class="feature-copy">
+          <p class="eyebrow dark">Landscape ecology</p>
+          <h2>Connectivity</h2>
+          <p>
+            Connectivity is a core theme of the project. By combining movement data,
+            habitat information, and landscape analysis, the project can help show how
+            bears travel through south Georgia and where important habitat linkages may exist.
+          </p>
+          <ul class="feature-list">
+            <li>Movement pathways between occupied areas</li>
+            <li>Potential barriers and pinch points</li>
+            <li>How habitat composition shapes travel</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-section alt">
+      <div class="container feature-grid">
+        <div class="feature-copy">
+          <p class="eyebrow dark">Noninvasive monitoring</p>
+          <h2>Genetics and hair snares</h2>
+          <p>
+            Hair snare stations and genetic analyses can extend what is possible beyond
+            direct captures. These methods can support individual identification,
+            assessment of diversity, and questions about broader population structure.
+          </p>
+          <ul class="feature-list">
+            <li>Individual detection from collected samples</li>
+            <li>Population diversity and relatedness</li>
+            <li>Monitoring across broad and remote areas</li>
+          </ul>
+        </div>
+        <div class="feature-image">
+          <img src="images/cub_portrait.jpg" alt="Black bear cub near a tree" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-section">
+      <div class="container feature-grid">
+        <div class="feature-image">
+          <img src="images/team_bear.jpg" alt="Field team with an adult black bear" />
+        </div>
+        <div class="feature-copy">
+          <p class="eyebrow dark">Movement ecology</p>
+          <h2>GPS collaring</h2>
+          <p>
+            GPS collars provide fine-scale movement data that can be used to examine
+            habitat use, daily and seasonal movement, denning behavior, and responses
+            to important landscape features.
+          </p>
+          <ul class="feature-list">
+            <li>Home range and space use</li>
+            <li>Habitat relationships across landscapes</li>
+            <li>Daily and seasonal movement patterns</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feature-section alt">
+      <div class="container feature-grid">
+        <div class="feature-copy">
+          <p class="eyebrow dark">Field monitoring</p>
+          <h2>Camera photos</h2>
+          <p>
+            Camera detections help document bear activity, reproduction, and site use
+            in areas where direct observation is difficult. They also provide strong
+            visuals for communicating the project to the public.
+          </p>
+          <ul class="feature-list">
+            <li>Family groups and cub observations</li>
+            <li>Repeated use of habitats and travel routes</li>
+            <li>Visual records from remote field sites</li>
+          </ul>
+        </div>
+        <div class="feature-image">
+          <img src="images/camera_family.jpg" alt="Trail camera image of a sow and cubs" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark">Field gallery</p>
+          <h2>Images from the South Georgia Bear Project</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item wide">
+            <img src="images/hero_cubs.jpg" alt="Researcher holding bear cubs in the field" />
+            <figcaption>Field work with cubs</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/cub_portrait.jpg" alt="Black bear cub portrait" />
+            <figcaption>Young bear in south Georgia habitat</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/camera_open.jpg" alt="Trail camera image in pine habitat" />
+            <figcaption>Camera detections in pine flatwoods</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/camera_family.jpg" alt="Sow and cubs on camera" />
+            <figcaption>Family groups recorded on cameras</figcaption>
+          </figure>
+          <figure class="gallery-item wide">
+            <img src="images/team_bear.jpg" alt="Field crew with adult bear" />
+            <figcaption>Capture and collar field team</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section callout" id="report">
+      <div class="container callout-grid">
+        <div>
+          <p class="eyebrow">Public sightings</p>
+          <h2>Keep the research site and the sightings form connected</h2>
+          <p>
+            This page can act as the main project website while still pointing visitors
+            to the public reporting form when they have a bear sighting, track, or photo to share.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://survey123.arcgis.com/share/018169ff47fe4ec694b55c933826585d" target="_blank" rel="noreferrer">Open Sighting Form</a>
+            <a class="btn btn-secondary dark-outline" href="mailto:Alex.Coombs@uga.edu">Contact the Project</a>
+          </div>
+        </div>
+
+        <div class="callout-panel">
+          <h3>Good next additions</h3>
+          <ul>
+            <li>Meet the team section</li>
+            <li>Map or study area graphic</li>
+            <li>Partner or funding logos</li>
+            <li>Publications and reports</li>
+            <li>News, updates, or field notes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h3>South Georgia Bear Project</h3>
+        <p>
+          A public-facing research website for black bear work in south Georgia.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer-label">Contact</p>
+        <a href="mailto:Alex.Coombs@uga.edu">Alex.Coombs@uga.edu</a>
+        <p>Black Bear Research Coordinator</p>
+        <p>University of Georgia</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
